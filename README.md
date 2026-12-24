@@ -6,6 +6,8 @@
 
 ![Benchmark cockpit dashboards for seven vector database backends, centered on the phrase "same corpus, same queries, swap the database"](docs/hero.jpg)
 
+**Measured results for all seven backends on one page: [kenimoto.dev/products/rag-retriever-bench/](https://kenimoto.dev/products/rag-retriever-bench/?utm_source=github&utm_medium=readme&utm_campaign=rag-retriever-bench)**
+
 Benchmark harness for RAG retrieval backends: **same corpus, same queries, same metrics — swap the database.**
 
 Most RAG evaluation tools score the *answers* (ragas, DeepEval) or the *embedding models* (MTEB, JMTEB). This one scores the layer in between: the **retrieval backend**. It answers questions like *"at my corpus size and query pattern, is pgvector enough, or do I need something else?"* — with measured numbers instead of vendor benchmarks.
